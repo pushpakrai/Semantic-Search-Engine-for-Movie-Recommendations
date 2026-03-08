@@ -64,8 +64,3 @@ If this helps, star ⭐ the repo and follow for more AI/ML projects!
 
 ## 📄 License
 MIT License - free to use/fork.
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer" />
-  <br>Made with ❤️ for movie lovers | Questions? Open an issue!
-</div>
